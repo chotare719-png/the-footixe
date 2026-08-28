@@ -1,0 +1,69 @@
+{
+  "env": {
+    "NEXT_PUBLIC_SUPABASE_URL": "https://cpirnxrlpywjkkcgfrkw.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_TBQdM2ULn3unsuDPbuqBAQ_OA7lRTv4",
+    "SUPABASE_SERVICE_ROLE_KEY": "sb_secret_Vr5mmiZmO0vVDiqUKLvfYQ_qIa-vAxS",
+    "VITE_SUPABASE_URL": "https://cpirnxrlpywjkkcgfrkw.supabase.co",
+    "VITE_SUPABASE_ANON_KEY": "sb_publishable_TBQdM2ULn3unsuDPbuqBAQ_OA7lRTv4",
+    "VITE_GOOGLE_CLIENT_ID": "1065078894672-rmp5kp8vfjns5rn9kp5psfp16g691043.apps.googleusercontent.com",
+    "VITE_GOOGLE_AUTH_PROXY": "https://designarena.ai/auth/google/callback",
+    "VITE_DISCORD_CLIENT_ID": "1536767274021556254",
+    "VITE_DISCORD_REDIRECT_URI": "https://thefootix-whitelist-nwio.arcada.app/auth/callback",
+    "FULLSTACK_PROJECT_REF": "cpirnxrlpywjkkcgfrkw",
+    "FULLSTACK_RESTORE_API_URL": "https://designarena.ai/api/fullstack-restore"
+  },
+  "rewrites": [
+    {
+      "source": "/auth/callback",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/auth/steam",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/apply",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/login",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/profile",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/rules",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/store",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/leaderboard",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/creators",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/staff",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/discord-callback",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/test-role",
+      "destination": "/index.html"
+    }
+  ]
+}
